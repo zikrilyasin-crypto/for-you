@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Spesial Untukmu 💌</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-awal">
+
+    <!-- Wadah Hujan Emote -->
+    <div id="emoji-container"></div>
+
+    <!-- BAGIAN 1: AMPLOP / PEMBUKA -->
+    <div id="screen-intro" class="card intro-card">
+        <img src="pita merah pastel.png.jpg" onerror="this.src='pita merah pastel.png'" alt="Pita" class="ribbon-top">
+        <img src="snoopy love besar.jpg" alt="Snoopy Love" class="sticker-main">
+        <h1>Hai Kamu! 🌷</h1>
+        <p>Ada pesan kecil dari jauh nih buat kamu...</p>
+        <button id="btn-buka" class="btn-pastel">Buka Surat 💌</button>
+    </div>
+
+    <!-- BAGIAN 2: ISI SURAT (BALON OBROLAN + BG.BUNGA) -->
+    <div id="screen-letter" class="card letter-card hidden">
+        <div class="letter-header">
+            <img src="snoopy bunga + surat.jpg" alt="Snoopy Surat" class="sticker-small">
+            <span>Untuk Kamu di Sana ✨</span>
+        </div>
+
+        <div id="chat-box" class="chat-container">
+            <!-- Balon obrolan akan muncul di sini lewat JavaScript -->
+        </div>
+
+        <button id="btn-next" class="btn-pastel">Lanjut Baca 💬</button>
+    </div>
+
+    <!-- BAGIAN 3: PENUTUP (BG KOTAK-KOTAK MERAH) -->
+    <div id="screen-ending" class="card ending-card hidden">
+        <img src="snoopy pita merah.jpg" alt="Snoopy Pita" class="sticker-small">
+        <h2>Terima Kasih Sudah Baca! 🎀</h2>
+        <p>Jaga kesehatan selalu di sana ya. Sampai ketemu lagi!</p>
+        <img src="snoopy bye bye.jpg" alt="Snoopy Bye" class="sticker-main">
+        <button id="btn-ulang" class="btn-pastel">Baca Ulang 🔄</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

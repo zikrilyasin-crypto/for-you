@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.8s ease-in-out;
+    overflow: hidden;
+}
+
+/* Latar Belakang Tiap Bagian */
+body.bg-awal {
+    background-image: url('gradasi pinggir.jpg');
+}
+
+body.bg-akhir {
+    background-image: url('kotak kotak merah.jpg');
+}
+
+/* Desain Kartu Umum */
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 25px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(180, 60, 80, 0.2);
+    animation: popIn 0.6s ease;
+    z-index: 10;
+}
+
+.intro-card, .ending-card {
+    background: rgba(255, 248, 249, 0.92);
+    border: 3px solid #ffb3c1;
+}
+
+/* Kotak Surat dengan Background Bunga */
+.letter-card {
+    background-image: url('bg.bunga.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #ff8fa3;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Stiker & Pita */
+.ribbon-top {
+    width: 90px;
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+}
+
+.sticker-main {
+    width: 140px;
+    border-radius: 15px;
+    margin: 10px auto;
+    display: block;
+}
+
+.sticker-small {
+    width: 65px;
+    border-radius: 12px;
+}
+
+h1, h2 {
+    color: #c9184a;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #590d22;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Header & Balon Obrolan */
+.letter-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #c9184a;
+}
+
+.chat-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 280px;
+    overflow-y: auto;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+.chat-bubble {
+    background: rgba(255, 255, 255, 0.93);
+    color: #590d22;
+    padding: 12px 16px;
+    border-radius: 18px 18px 18px 4px;
+    text-align: left;
+    font-size: 14.5px;
+    line-height: 1.5;
+    box-shadow: 0 4px 10px rgba(201, 24, 74, 0.12);
+    border: 1.5px solid #ffccd5;
+    animation: slideUp 0.4s ease forwards;
+}
+
+/* Tombol Interaktif */
+.btn-pastel {
+    background: #ff758f;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 117, 143, 0.4);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn-pastel:hover {
+    background: #ff4d6d;
+    transform: scale(1.05);
+}
+
+/* Animasi Emote Melayang */
+.floating-emoji {
+    position: fixed;
+    bottom: -30px;
+    font-size: 26px;
+    pointer-events: none;
+    animation: floatUp 3s ease-in forwards;
+    z-index: 99;
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.85); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+    0% { transform: translateY(15px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-105vh) rotate(25deg); opacity: 0; }
+}
